@@ -1,48 +1,38 @@
-# ✈️ Airport Management System
+# Airport Management System (C++ / DSA)
 
-A command-line based Airport Management System developed in C++ that simulates real-world functionalities such as booking tickets, managing flights, baggage tracking, and handling reservations. Built using core **Data Structures and Algorithms**.
+A console-based coursework project simulating airport operations using C++ and fundamental data structures.
 
+## Features
 
----
+- Domestic and international airport management
+- Ticket booking and cancellation, passenger records and reservations
+- Boarding simulation and baggage tracking
+- Object-oriented design with airport, flight, passenger and baggage classes
 
-## 📌 Features
-- Add & remove **domestic/international airports**
-- Book & cancel tickets (manual/online)
-- Display passenger lists and reservations
-- Queue-based boarding simulation
-- Baggage tracking
-- Exit option for safe shutdown
+## Data structures
 
----
+The project demonstrates arrays, stacks, linked lists, linear search and dynamic memory management.
 
-## 🏗️ Components
+## Repository structure
 
-### Classes Implemented:
-- `Airport`  
-  - Domestic & International subclasses  
-- `Flight`  
-- `Passenger`  
-  - Includes optional special services  
-- `Baggage`  
-- `BoardingQueue`  
-  - Stack-based structure for managing airports  
-- `LinkedList`  
-  - For managing passenger records
+- [C++ source](Airport_Managemnet_System/Airport_Managemnet_System_code.cpp)
+- [Project documentation](Airport_Managemnet_System/Airport%20Management%20System%20documentation.docx)
+- [LICENSE](LICENSE)
 
----
+## Build and run
 
-## 📚 DSA Concepts Used
-- **Arrays**: String manipulation and object data handling
-- **Stack**: Airport queue management (boarding)
-- **Linked List**: Efficient passenger reservation system
-- **Linear Search**: For passenger lookup and deletion
-- **Dynamic Memory**: Manual memory handling using `new` and `delete`
+From the repository root, using a compatible C++ compiler:
 
----
-
-## 🚀 Usage
-
-### Compile and Run
 ```bash
-g++ main.cpp -o airport
-./airport
+g++ "Airport_Managemnet_System/Airport_Managemnet_System_code.cpp" -o airport
+```
+
+Run the resulting executable (`./airport` on Unix-like systems, or `airport.exe` on Windows). Review compiler diagnostics for any platform-specific dependencies.
+
+## Scope
+
+Educational simulation, not an operational airport or passenger-record system. Use fictional test records only.
+
+## License
+
+See [LICENSE](LICENSE).
